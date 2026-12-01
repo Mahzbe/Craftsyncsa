@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" role="img" aria-labelledby="title desc">
+<title id="title">Craft FC crest</title><desc id="desc">Black and gold football shield with crown, three youth players, football, and the words Play Learn Grow Belong, More Than a Game, Established 2026.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a5"/><stop offset=".35" stop-color="#d9ad42"/><stop offset=".7" stop-color="#a87516"/><stop offset="1" stop-color="#f7d878"/></linearGradient><linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aeb4bf"/></linearGradient></defs>
+<rect width="720" height="820" fill="#050505"/>
+<path d="M360 25 L405 84 L470 52 L489 112 L558 100 L546 160 L642 195 L618 590 L540 690 L360 790 L180 690 L102 590 L78 195 L174 160 L162 100 L231 112 L250 52 L315 84Z" fill="#080808" stroke="url(#gold)" stroke-width="12"/>
+<path d="M360 40 L398 100 L470 72 L480 132 L555 120 L548 175 L610 207 L588 574 L520 660 L360 760 L200 660 L132 574 L110 207 L172 175 L165 120 L240 132 L250 72 L322 100Z" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M235 112 L235 75 L282 102 L360 30 L438 102 L485 75 L485 112 Q360 170 235 112Z" fill="url(#gold)" stroke="#080808" stroke-width="7"/>
+<text x="360" y="218" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" letter-spacing="7">PLAY  |  LEARN  |  GROW  |  BELONG</text>
+<text x="360" y="330" fill="url(#gold)" stroke="#5b4215" stroke-width="2" paint-order="stroke" font-family="Arial,sans-serif" font-size="92" font-weight="900" text-anchor="middle" letter-spacing="-4">CRAFT FC</text>
+<text x="360" y="374" fill="#f3ce6a" font-family="Arial,sans-serif" font-size="27" font-style="italic" font-weight="bold" text-anchor="middle">Developing Talent. Building Character.</text>
+<path d="M150 415 Q360 350 570 415 L540 620 Q360 710 180 620Z" fill="url(#silver)" stroke="url(#gold)" stroke-width="8"/>
+<g fill="#090909" stroke="#d5a83d" stroke-width="5"><circle cx="360" cy="458" r="30"/><path d="M315 492 Q360 475 405 492 L422 595 L298 595Z"/><path d="M320 510 L250 548 L235 535 L300 488Z M400 510 L470 548 L485 535 L420 488Z"/><circle cx="245" cy="525" r="20"/><circle cx="475" cy="525" r="20"/><path d="M220 555 L270 555 L285 620 L205 620Z M450 555 L500 555 L515 620 L435 620Z"/></g>
+<text x="360" y="568" fill="#e8bd50" font-family="Arial,sans-serif" font-size="48" font-weight="900" text-anchor="middle">10</text>
+<circle cx="360" cy="660" r="70" fill="#fff" stroke="#080808" stroke-width="10"/><path d="M360 590 L385 626 L370 652 L330 652 L310 626Z M290 660 L330 652 L350 690 L330 724 L300 710Z M430 660 L390 652 L370 690 L390 724 L420 710Z M330 652 L370 652 L390 626 M350 690 L370 690 M330 724 L360 730 L390 724" fill="#151515" stroke="#151515" stroke-width="8"/>
+<path d="M135 705 L585 705 L540 755 L360 790 L180 755Z" fill="#050505" stroke="url(#gold)" stroke-width="8"/>
+<text x="360" y="744" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="900" text-anchor="middle" letter-spacing="5">MORE THAN A GAME</text>
+<text x="360" y="790" fill="#f3ce6a" font-family="Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" letter-spacing="4">★  EST. 2026  ★</text>
+</svg>
